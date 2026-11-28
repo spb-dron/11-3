@@ -6,7 +6,7 @@
 
 Ответ:
 
-https://github.com/spb-dron/11-3/screenshots/154710.png
+https://github.com/spb-dron/11-3/tree/main/screenshots/154710.png
 
 Задание 2. Kibana
 
@@ -16,7 +16,7 @@ https://github.com/spb-dron/11-3/screenshots/154710.png
 
 Ответ:
 
-https://github.com/spb-dron/11-3/screenshots/155205.png
+https://github.com/spb-dron/11-3/tree/main/screenshots/155205.png
 
 Задание 3. Logstash
 
@@ -26,7 +26,7 @@ https://github.com/spb-dron/11-3/screenshots/155205.png
 
 Ответ:
 
-https://github.com/spb-dron/11-3/screenshots/161853.png
+https://github.com/spb-dron/11-3/tree/main/screenshots/161853.png
 
 Задание 4. Filebeat.
 
@@ -36,4 +36,4 @@ https://github.com/spb-dron/11-3/screenshots/161853.png
 
 Ответ:
 
-https://github.com/spb-dron/11-3/screenshots/162345.png
+https://github.com/spb-dron/11-3/tree/main/screenshots/162345.png
